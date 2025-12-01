@@ -1,0 +1,15 @@
+.dashboard-container {
+  margin: auto;
+  width: 400px;
+  padding: 20px;
+  text-align: center;
+}
+input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+.delete-btn {
+  background-color: red;
+  color: white;
+}

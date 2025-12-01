@@ -1,0 +1,15 @@
+body {
+  font-family: Arial;
+  background-color: #f7f7f7;
+  margin: 0;
+}
+nav {
+  background: black;
+  color: white;
+  padding: 10px;
+}
+nav a, nav button {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
